@@ -91,3 +91,61 @@ download
 - create the link using anchor tag like
 ``` <a href="#idname">goto_idname</a>```
 - the id name and section name must be same to easily naviagte
+#### to email to someone 
+- to send mail we use `` href="mailto:hr@gmail.com" ``
+#### phone number link
+- to phone we use `` href="tel:9398698582" ``
+#### sms link
+- ``` <a herf="sms:+91-9398698582&body=hello good morning">send sms</a> ```
+#### To pop-up msgs:
+- ``` <a href="javscript:alert('Welcome to html page')">POP-UP</a> ```
+
+## Image tag:
+- image tag is void tag that means it only has open tag.
+- src attribute specifies the location of the image.
+
+- Attributes:
+- src : Specifies the location (url) of the image to be displayed.
+- alt : provides alternative text for an image when image is not display.
+- width : Specifies the width of the image.
+- height : Specifies the height of the image.
+- title : Displaying the additional information when the user hovers over the image
+- loading="lazy" element are loaded when they are about to be riewed by the user.
+- `` <img title="my immage" height="10%" width="10%" loading="lazy" src="https://placehold.co/200" alt="image" >
+
+- 1. if you click image you need to navigate another page ?
+- keep anchor tag in-btw the img tag.
+## Adding hr tag(horizontal tag):
+- hr tag is for horizontal-line.
+- this tag depends on the parent like div tag if the tag is sub. we dont use hr tag.
+- `` <hr>``
+
+## Tables Tags:
+![table_image](Table1.png)
+- table is the parent element
+- th is the table head-->heading
+- tr is the table row
+- td is the table data-->at that particular page
+- we have attribute allign="center"
+``` html 
+<table width="100%"  border>
+    <tr>
+        <th>name</th>
+        <th>phone number</th>
+        <th>email</th>
+        <th>course</th>
+    </tr>
+    <tr>
+        <td>Yugesh</td>
+        <td align="center" >2345678</td>
+        <td>y@gmail.com</td>
+        <td>b.tech</td>
+    </tr>
+    <tr>
+        <td>nani</td>
+        <td>987654</td>
+        <td>n@gmail.com</td>
+        <td>java</td>
+    </tr>
+</table>
+![table_example](table.drawio)

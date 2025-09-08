@@ -1,0 +1,75 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" version="28.1.2">
+  <diagram name="ClassLoaderProcess" id="0">
+    <mxGraphModel dx="1281" dy="710" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fuSyFXTDwnLt9bH8Zrfl-30" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="230" y="200" width="410" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Find class" style="shape=rhombus;whiteSpace=wrap;html=1;fontColor=#FFFFFF;strokeColor=#FFFFFF;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="370" y="40" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Extension Class Loader&lt;br&gt;$JAVA_HOME/lib/ext" style="shape=rectangle;whiteSpace=wrap;html=1;fontColor=#FFFFFF;strokeColor=#FFFFFF;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="950" y="300" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="Find class" style="shape=rhombus;whiteSpace=wrap;html=1;fontColor=#FFFFFF;strokeColor=#FFFFFF;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="370" y="150" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="Application Class Loader&lt;br&gt;classpath env variable, -cp" style="shape=rectangle;whiteSpace=wrap;html=1;fontColor=#FFFFFF;strokeColor=#FFFFFF;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="120" y="260" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="Find class" style="shape=rhombus;whiteSpace=wrap;html=1;fontColor=#FFFFFF;strokeColor=#FFFFFF;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="370" y="260" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="Class loaded" style="shape=ellipse;whiteSpace=wrap;html=1;fontColor=#FFFFFF;strokeColor=#FFFFFF;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="520" y="260" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="ClassNotFoundException" style="shape=rectangle;whiteSpace=wrap;html=1;fontColor=#FFFFFF;strokeColor=#FFFFFF;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="370" y="370" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="First class search" style="shape=rectangle;whiteSpace=wrap;html=1;fontColor=#FFFFFF;strokeColor=#FFFFFF;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="10" y="40" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="Load class&lt;br&gt;Process Starts" style="shape=rectangle;whiteSpace=wrap;html=1;fontColor=#FFFFFF;strokeColor=#FFFFFF;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="10" y="260" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="20" style="endArrow=block;html=1;strokeColor=#FFFFFF;" parent="1" target="3" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="70" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="21" style="endArrow=block;html=1;strokeColor=#FFFFFF;" parent="1" source="3" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="23" style="endArrow=block;html=1;strokeColor=#FFFFFF;" parent="1" source="6" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="24" style="endArrow=block;html=1;strokeColor=#FFFFFF;" parent="1" source="8" target="9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="25" style="endArrow=block;html=1;strokeColor=#FFFFFF;" parent="1" source="9" target="10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="26" style="endArrow=block;html=1;strokeColor=#FFFFFF;" parent="1" source="8" target="5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="28" style="endArrow=block;html=1;strokeColor=#FFFFFF;" parent="1" source="9" target="11" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;table width=&quot;100%&quot; border=&quot;&quot; style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;name&lt;/th&gt;&lt;th&gt;phone number&lt;/th&gt;&lt;th&gt;email&lt;/th&gt;&lt;th&gt;course&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Yugesh&lt;/td&gt;&lt;td&gt;2345678&lt;/td&gt;&lt;td&gt;y@gmail.com&lt;/td&gt;&lt;td&gt;b.tech&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;nani&lt;/td&gt;&lt;td&gt;987654&lt;/td&gt;&lt;td&gt;n@gmail.com&lt;/td&gt;&lt;td&gt;java&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" link="&lt;table width=&quot;100%&quot; border=&quot;&quot; style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th&gt;name&lt;/th&gt;&lt;th&gt;phone number&lt;/th&gt;&lt;th&gt;email&lt;/th&gt;&lt;th&gt;course&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Yugesh&lt;/td&gt;&lt;td&gt;2345678&lt;/td&gt;&lt;td&gt;y@gmail.com&lt;/td&gt;&lt;td&gt;b.tech&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;nani&lt;/td&gt;&lt;td&gt;987654&lt;/td&gt;&lt;td&gt;n@gmail.com&lt;/td&gt;&lt;td&gt;java&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" id="fuSyFXTDwnLt9bH8Zrfl-29">
+          <mxCell style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+            <mxGeometry x="270" y="250" width="340" height="100" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="fuSyFXTDwnLt9bH8Zrfl-31" value="Example image" style="text;strokeColor=none;fillColor=none;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="375" y="350" width="130" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
